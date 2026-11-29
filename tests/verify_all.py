@@ -148,7 +148,7 @@ class PythonLabVerification(unittest.TestCase):
         self.assertIn("Final Bill: 4500.0", self.run_program(PROGRAMS[26]))
         self.assertIn("Division: 2.0", self.run_program(PROGRAMS[27]))
         self.assertIn("Activity logged successfully", self.run_program(PROGRAMS[28]))
-        self.assertRegex((self.work / "log.txt").read_text(), r" - Login\\n$")
+        self.assertRegex((self.work / "log.txt").read_text(), r" - Login\n$")
         out = self.run_program(PROGRAMS[29])
         self.assertIn("Square: 16", out)
         self.assertIn("Cube: 64", out)

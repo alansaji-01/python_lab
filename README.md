@@ -49,11 +49,11 @@ Use Python 3:
 python 01_unique_sorted_crops.py
 ```
 
-Some exercises require an input file or separate module in the same directory:
-- `05_file_line_word_count.py` requires `input.txt`.
-- `13_copy_file_uppercase.py` requires `source.txt`.
-- `14_module_circle_area_factorial.py` imports `mymath.py`; its module function definitions are included as comments in that exercise file.
-- `21_csv_student_average_marks.py` requires `marks.csv`.
-- `30_module_square_cube.py` imports `mymodule.py`; its module function definitions are included as comments in that exercise file.
+Companion files from the practical record are included:
+- `input.txt` — sample text for Question 5.
+- `source.txt` — sample text for Question 13.
+- `marks.csv` — sample student marks for Question 21.
+- `mymath.py` — module used by Question 14.
+- `mymodule.py` — module used by Question 30.
 
-SQLite exercises create their database files automatically. The programs are based on the supplied practical record.
+Run Questions 7 before 8 to create the student database, and Question 15 before 16 to create the product database. SQLite database files are created automatically. The programs and sample data are based on the supplied practical record.

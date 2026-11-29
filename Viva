@@ -1,1 +1,587 @@
+PYTHON VIVA QUESTIONS AND ANSWERS
 
+1. What is Python?
+Python is a high-level, interpreted, general-purpose programming language known for its simple and readable syntax.
+
+2. Who developed Python?
+Guido van Rossum developed Python. It was first released in 1991.
+
+3. What are the features of Python?
+- Easy to learn and read
+- Interpreted language
+- Object-oriented
+- Dynamically typed
+- Open-source
+- Portable
+- Supports multiple programming paradigms
+
+4. What is an interpreted language?
+An interpreted language executes code through an interpreter rather than requiring the programmer to manually compile the program into machine code beforehand.
+
+5. What is indentation in Python?
+Indentation means spaces at the beginning of a line. Python uses indentation to define blocks of code.
+
+6. What is a comment in Python?
+Comments are statements used to explain code. They are ignored during execution.
+
+# This is a comment
+
+7. How do you print output in Python?
+print("Hello World")
+
+8. How do you accept input from the user?
+name = input("Enter your name: ")
+
+9. What is a variable?
+A variable is a name used to store or refer to a value.
+
+x = 10
+name = "John"
+
+10. Is Python case-sensitive?
+Yes. name, Name, and NAME are different identifiers.
+
+11. What are the basic data types in Python?
+int - Whole numbers
+float - Decimal numbers
+str - Strings or text
+bool - True or False
+complex - Complex numbers
+
+12. What is dynamic typing?
+Python automatically determines the data type of a variable at runtime.
+
+x = 10
+x = "Hello"
+
+13. How do you check the data type?
+x = 10
+print(type(x))
+
+Output: <class 'int'>
+
+14. What is type casting?
+Type casting means converting one data type into another.
+
+x = "10"
+y = int(x)
+
+15. What is the difference between int and float?
+int stores whole numbers, while float stores decimal numbers.
+
+16. What is a Boolean value?
+A Boolean represents either True or False.
+
+17. What are operators?
+Operators are symbols used to perform operations on values and variables.
+
+18. What are the types of operators in Python?
+Arithmetic operators
+Relational or comparison operators
+Logical operators
+Assignment operators
+Bitwise operators
+Membership operators
+Identity operators
+
+19. What are arithmetic operators?
++, -, *, /, %, //, **
+
++ Addition
+- Subtraction
+* Multiplication
+/ Division
+% Modulus
+// Floor division
+** Power
+
+20. Difference between / and //?
+/ gives normal division.
+// gives floor division.
+
+print(10 / 3)
+print(10 // 3)
+
+21. What is the modulus operator?
+% returns the remainder of division.
+
+print(10 % 3)
+
+Output: 1
+
+22. What are logical operators?
+and, or, not.
+
+23. What are comparison operators?
+==, !=, >, <, >=, <=.
+
+24. Difference between = and ==?
+= assigns a value.
+== compares two values.
+
+25. What are conditional statements?
+Conditional statements execute code depending on whether a condition is true or false.
+
+Types:
+if
+if-else
+if-elif-else
+Nested if
+
+26. What is the purpose of if?
+It executes a block only when the given condition is true.
+
+27. What is a loop?
+A loop repeatedly executes a block of code.
+
+28. What are the loops available in Python?
+for loop
+while loop
+
+29. Difference between for and while loop?
+for loop is commonly used to iterate over a sequence or range.
+while loop executes as long as a condition is true.
+
+30. What is the range() function?
+It generates a sequence of numbers.
+
+for i in range(1, 6):
+    print(i)
+
+Output: 1, 2, 3, 4, 5
+
+31. What is the difference between break and continue?
+break terminates the loop.
+continue skips the current iteration and moves to the next iteration.
+
+32. What is pass?
+pass is a null statement. It does nothing and is used as a placeholder.
+
+33. What is a nested loop?
+A loop inside another loop is called a nested loop.
+
+34. What is a list?
+A list is an ordered, mutable collection that allows duplicate values.
+
+a = [10, 20, 30, 20]
+
+35. What is a tuple?
+A tuple is an ordered, immutable collection that allows duplicate values.
+
+a = (10, 20, 30)
+
+36. What is a set?
+A set is an unordered collection of unique values.
+
+a = {10, 20, 30}
+
+37. What is a dictionary?
+A dictionary stores data in key-value pairs.
+
+student = {"name": "John", "age": 20}
+
+38. Difference between list and tuple?
+List is mutable and uses square brackets.
+Tuple is immutable and uses parentheses.
+
+39. Difference between list and set?
+List allows duplicates.
+Set stores unique elements.
+List is ordered; set does not guarantee positional order.
+
+40. What is mutable and immutable?
+Mutable objects can be modified after creation, such as lists, dictionaries and sets.
+Immutable objects cannot be modified after creation, such as strings, tuples and integers.
+
+41. What is a dictionary key?
+A dictionary key is used to access its corresponding value. Keys must be hashable and unique.
+
+42. What is slicing?
+Slicing is used to extract a portion of a sequence.
+
+a = [10, 20, 30, 40, 50]
+print(a[1:4])
+
+Output: [20, 30, 40]
+
+43. What is indexing?
+Indexing is used to access an individual element using its position. Python indexing starts at 0.
+
+44. What is negative indexing?
+Negative indexing accesses elements from the end of a sequence.
+
+a = [10, 20, 30]
+print(a[-1])
+
+Output: 30
+
+45. What is a function?
+A function is a reusable block of code designed to perform a specific task.
+
+46. How do you define a function in Python?
+Using the def keyword.
+
+def add(a, b):
+    return a + b
+
+47. What is the difference between parameter and argument?
+Parameter is a variable declared in the function definition.
+Argument is the actual value passed during a function call.
+
+48. What is the return statement?
+It sends a result back from a function to the caller.
+
+49. What is a built-in function?
+A function already provided by Python.
+
+Examples: print(), input(), len(), sum(), max(), min().
+
+50. What is a user-defined function?
+A function created by the programmer using def.
+
+51. What is recursion?
+Recursion is when a function calls itself.
+
+52. What is a lambda function?
+A lambda function is a small anonymous function defined using the lambda keyword.
+
+square = lambda x: x * x
+print(square(5))
+
+Output: 25
+
+53. What is the difference between local and global variables?
+Local variable is declared inside a function.
+Global variable is declared outside a function and can be accessed from functions, subject to scope rules.
+
+54. What is OOP?
+Object-Oriented Programming is a programming approach based on objects and classes.
+
+55. What is a class?
+A class is a blueprint for creating objects.
+
+class Student:
+    pass
+
+56. What is an object?
+An object is an instance of a class.
+
+57. What is a constructor?
+A constructor-like initializer in Python is __init__(). It is automatically called when an object is created.
+
+class Student:
+    def __init__(self, name):
+        self.name = name
+
+58. What is self?
+self refers to the current instance of the class. It is used to access instance attributes and methods.
+
+59. What are the four main principles of OOP?
+1. Encapsulation
+2. Inheritance
+3. Polymorphism
+4. Abstraction
+
+60. What is inheritance?
+Inheritance allows one class to acquire properties and methods from another class.
+
+61. What is polymorphism?
+Polymorphism means the same interface or operation can have different behavior depending on the object or context.
+
+62. What is encapsulation?
+Encapsulation combines data and methods within a class and controls how the data is accessed.
+
+63. What is abstraction?
+Abstraction hides implementation details and exposes the essential functionality.
+
+64. What is a method?
+A method is a function defined inside a class.
+
+65. What is method overriding?
+Method overriding occurs when a subclass provides its own implementation of a method inherited from its parent class.
+
+66. What is a string?
+A string is a sequence of characters enclosed within quotes.
+
+s = "Python"
+
+67. Are strings mutable?
+No, strings are immutable.
+
+68. What is string concatenation?
+Joining two or more strings using +.
+
+a = "Hello"
+b = "World"
+print(a + b)
+
+69. What is the len() function?
+It returns the number of elements or characters.
+
+print(len("Python"))
+
+Output: 6
+
+70. What are some string methods?
+upper() - Converts to uppercase
+lower() - Converts to lowercase
+strip() - Removes surrounding whitespace
+replace() - Replaces text
+split() - Splits a string into a list
+find() - Finds a substring position
+
+71. What is an exception?
+An exception is an error or abnormal condition that occurs during program execution.
+
+72. What is exception handling?
+Exception handling allows us to handle runtime errors and prevent the program from terminating unexpectedly.
+
+73. What are try and except?
+try contains code that may cause an exception.
+except handles the exception.
+
+try:
+    x = 10 / 0
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+74. What is finally?
+The finally block executes after try and except handling, whether an exception occurred or not, subject to normal control flow.
+
+75. What is file handling?
+File handling is used to create, read, write, and modify files.
+
+76. What are file opening modes?
+r - Read
+w - Write; overwrites existing contents
+a - Append
+x - Create a new file
+r+ - Read and write
+
+77. What is the open() function?
+It opens a file for performing operations.
+
+f = open("data.txt", "r")
+
+78. What is the close() method?
+It closes an opened file and releases associated resources.
+
+79. What is the with statement in file handling?
+It manages the file automatically and closes it when the block exits.
+
+with open("data.txt", "r") as f:
+    data = f.read()
+    print(data)
+
+80. Program to check even or odd
+
+n = int(input("Enter a number: "))
+if n % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+Logic: If the remainder after division by 2 is zero, the number is even.
+
+81. Program to find factorial
+
+n = int(input("Enter a number: "))
+fact = 1
+for i in range(1, n + 1):
+    fact = fact * i
+print("Factorial =", fact)
+
+Logic: Multiply all integers from 1 to the given number.
+
+82. Program to check prime number
+
+n = int(input("Enter a number: "))
+count = 0
+for i in range(1, n + 1):
+    if n % i == 0:
+        count += 1
+if count == 2:
+    print("Prime")
+else:
+    print("Not Prime")
+
+Logic: A prime number has exactly two factors: 1 and itself.
+
+83. Program to reverse a number
+
+n = int(input("Enter a number: "))
+rev = 0
+while n > 0:
+    digit = n % 10
+    rev = rev * 10 + digit
+    n = n // 10
+print("Reverse =", rev)
+
+84. Program to check palindrome
+
+s = input("Enter a string: ")
+if s == s[::-1]:
+    print("Palindrome")
+else:
+    print("Not Palindrome")
+
+Logic: A palindrome reads the same forward and backward, like madam.
+
+85. Program to find Fibonacci series
+
+n = int(input("Enter number of terms: "))
+a, b = 0, 1
+for i in range(n):
+    print(a, end=" ")
+    a, b = b, a + b
+
+Output for 7 terms:
+0 1 1 2 3 5 8
+
+86. Program to check Armstrong number
+
+n = int(input("Enter a number: "))
+temp = n
+total = 0
+digits = len(str(n))
+while temp > 0:
+    digit = temp % 10
+    total += digit ** digits
+    temp //= 10
+if total == n:
+    print("Armstrong number")
+else:
+    print("Not Armstrong")
+
+Example: 153 = 1³ + 5³ + 3³
+
+87. Program to find largest of three numbers
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+if a >= b and a >= c:
+    print("Largest =", a)
+elif b >= a and b >= c:
+    print("Largest =", b)
+else:
+    print("Largest =", c)
+
+88. Program to find sum of list elements
+
+a = [10, 20, 30, 40]
+total = 0
+for i in a:
+    total += i
+print("Sum =", total)
+
+89. Program to count vowels
+
+s = input("Enter a string: ")
+count = 0
+for ch in s.lower():
+    if ch in "aeiou":
+        count += 1
+print("Vowels =", count)
+
+90. What is the extension of a Python file?
+.py
+
+91. What keyword defines a function?
+def
+
+92. What keyword defines a class?
+class
+
+93. What keywords are used for loops?
+for and while
+
+94. What is the keyword to return a value?
+return
+
+95. What keyword is used for inheritance?
+There is no special inheritance keyword. The parent class is specified in parentheses.
+
+96. How do you find length?
+len()
+
+97. How do you convert to integer?
+int()
+
+98. How do you convert to string?
+str()
+
+99. How do you convert to float?
+float()
+
+100. How do you find maximum?
+max()
+
+101. How do you find minimum?
+min()
+
+102. How do you find sum?
+sum()
+
+103. How do you get user input?
+input()
+
+104. How do you display output?
+print()
+
+105. How do you check data type?
+type()
+
+106. How do you create a list?
+Using square brackets: []
+
+107. How do you create a tuple?
+Using parentheses: ()
+
+108. How do you create a dictionary?
+Using curly brackets with key-value pairs.
+
+109. How do you create a set?
+Using curly brackets with unique elements, such as {1, 2, 3}.
+
+110. What does None mean?
+None represents the absence of a value.
+
+111. What does True mean?
+True is a Boolean true value.
+
+112. What does is check?
+Object identity.
+
+113. What does in check?
+Membership.
+
+114. What is __init__?
+It is an instance initializer method called when an object is created.
+
+115. What is IDE?
+IDE stands for Integrated Development Environment. It is software used to write, run and debug programs.
+
+TOP 15 QUESTIONS TO STUDY FIRST
+
+1. What is Python?
+2. What are the features of Python?
+3. What is indentation?
+4. What are the data types in Python?
+5. Difference between list and tuple.
+6. Difference between list and set.
+7. What is a dictionary?
+8. Difference between for and while.
+9. Difference between break, continue and pass.
+10. What is a function?
+11. What is OOP?
+12. What is a class and object?
+13. What is inheritance?
+14. What is exception handling?
+15. Explain factorial, prime, palindrome and Fibonacci programs.
+
+VIVA TIP
+
+If the examiner asks you to explain a program, explain it in this order:
+
+Input → Variable initialization → Loop or condition → Logic → Output.

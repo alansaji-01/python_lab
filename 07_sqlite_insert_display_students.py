@@ -9,13 +9,16 @@ try:
     cur = con.cursor()
     cur.execute("""
         CREATE TABLE IF NOT EXISTS student (
-            id INTEGER PRIMARY KEY,
+            id INTEGER,
             name TEXT NOT NULL,
             course TEXT NOT NULL
         )
     """)
+
+    # Reset sample rows so repeated runs always display exactly 3 records.
+    cur.execute("DELETE FROM student")
     cur.executemany(
-        "INSERT OR REPLACE INTO student (id, name, course) VALUES (?, ?, ?)",
+        "INSERT INTO student (id, name, course) VALUES (?, ?, ?)",
         [
             (1, "Arun", "MCA"),
             (2, "Anu", "BCA"),

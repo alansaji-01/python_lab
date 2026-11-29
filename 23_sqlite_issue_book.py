@@ -1,5 +1,5 @@
 """
-Question 23: Create an SQLite database with a book table. Implement book issuing by updating available to 'No'.
+Question 23: Create SQLite database with table. Implement issue book functionality (update available to No).
 """
 
 import sqlite3
@@ -9,15 +9,16 @@ try:
     cur = con.cursor()
     cur.execute("""
         CREATE TABLE IF NOT EXISTS book (
-            id INTEGER PRIMARY KEY,
+            id INTEGER,
             title TEXT NOT NULL,
             available TEXT NOT NULL
         )
     """)
-    # Add the sample book only if it does not already exist.
-    # Do not reset the availability when this program is run again.
+
+    # Prepare one predictable sample book for this practical demonstration.
+    cur.execute("DELETE FROM book")
     cur.execute(
-        "INSERT OR IGNORE INTO book (id, title, available) VALUES (?, ?, ?)",
+        "INSERT INTO book (id, title, available) VALUES (?, ?, ?)",
         (1, "Python", "Yes")
     )
     con.commit()
@@ -35,7 +36,6 @@ try:
             print("Book issued successfully")
         else:
             print("Book not available")
-
         con.commit()
 finally:
     con.close()

@@ -1,5 +1,5 @@
 """
-Question 15: Create an SQLite table, insert 5 products and display products whose price is greater than 500.
+Question 15: Create SQLite table. Insert 5 products and display products whose price > 500.
 """
 
 import sqlite3
@@ -9,13 +9,17 @@ try:
     cur = con.cursor()
     cur.execute("""
         CREATE TABLE IF NOT EXISTS product (
-            id INTEGER PRIMARY KEY,
+            id INTEGER,
             name TEXT NOT NULL,
             price REAL NOT NULL
         )
     """)
+
+    # Reset sample rows to avoid duplicate products on repeated runs,
+    # including databases created by an earlier version of this exercise.
+    cur.execute("DELETE FROM product")
     cur.executemany(
-        "INSERT OR REPLACE INTO product (id, name, price) VALUES (?, ?, ?)",
+        "INSERT INTO product (id, name, price) VALUES (?, ?, ?)",
         [
             (1, "Pen", 20),
             (2, "Bag", 800),

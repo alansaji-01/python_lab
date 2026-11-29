@@ -1,5 +1,5 @@
 """
-Question 31: Create an SQLite table, insert attendance records, and count present and absent students using an SQL query.
+Question 31: Create SQLite table. Insert records and count number of present and absent students using SQL query.
 """
 
 import sqlite3
@@ -9,13 +9,15 @@ try:
     cur = con.cursor()
     cur.execute("""
         CREATE TABLE IF NOT EXISTS attendance (
-            id INTEGER PRIMARY KEY,
+            id INTEGER,
             name TEXT NOT NULL,
-            status TEXT NOT NULL CHECK (status IN ('Present', 'Absent'))
+            status TEXT NOT NULL
         )
     """)
+
+    cur.execute("DELETE FROM attendance")
     cur.executemany(
-        "INSERT OR REPLACE INTO attendance (id, name, status) VALUES (?, ?, ?)",
+        "INSERT INTO attendance (id, name, status) VALUES (?, ?, ?)",
         [
             (1, "Arun", "Present"),
             (2, "Anu", "Absent"),
@@ -26,7 +28,11 @@ try:
     )
     con.commit()
 
-    cur.execute("SELECT status, COUNT(*) FROM attendance GROUP BY status ORDER BY status")
+    cur.execute("""
+        SELECT status, COUNT(*)
+        FROM attendance
+        GROUP BY status
+    """)
     for status, count in cur.fetchall():
         print(status, ":", count)
 finally:

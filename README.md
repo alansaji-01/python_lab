@@ -41,7 +41,7 @@ This repository contains all **32 exercises** from the supplied practical record
 | 31 | SQLite: count present and absent students | [`31_sqlite_count_attendance.py`](31_sqlite_count_attendance.py) |
 | 32 | SQLite: calculate total monthly expenses using SUM() | [`32_sqlite_monthly_expense_sum.py`](32_sqlite_monthly_expense_sum.py) |
 
-## Run a program
+## Verify all programs\n\nRun the automated checks for all 32 exercises (syntax, expected output, file handling, SQLite workflows, and selected invalid/boundary inputs):\n\n```bash\npython tests/verify_all.py\n```\n\nGitHub Actions runs the same verification automatically on every push and pull request to `main`.\n\n## Run a program
 
 Use Python 3:
 
